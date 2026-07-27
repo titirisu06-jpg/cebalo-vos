@@ -27,9 +27,9 @@ export const Header: React.FC<HeaderProps> = ({ cartCount, onOpenCart }) => {
     { name: 'Comunidad', href: '#community' },
   ];
 
-  const headerBgClass = isScrolled ? 'bg-mate-cream/95 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5';
-  const textColorClass = isScrolled ? 'text-mate-brownDark' : 'text-mate-cream';
-  const linkColorClass = isScrolled ? 'text-mate-brownDark/80 hover:text-mate-green' : 'text-mate-cream/90 hover:text-white drop-shadow-md';
+  const headerBgClass = isScrolled ? 'bg-[#FDFBF7]/95 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5';
+  const textColorClass = 'text-mate-brownDark';
+  const linkColorClass = 'text-mate-brownDark/80 hover:text-mate-green';
 
   return (
     <>
